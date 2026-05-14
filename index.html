@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matiyas &amp; Heran | Wedding Invitation</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@200;300;400;500;600&family=Cinzel:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+
+    <audio id="bg-music" loop preload="auto">
+        <source src="audio/wedding-music.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- ══════════════════════════════
+         SPLASH SCREEN
+    ══════════════════════════════ -->
+    <div id="splash">
+        <div class="splash-particles" id="splash-particles"></div>
+        <div class="splash-card">
+            <div class="orn-row"><span class="orn-line"></span><span class="orn-diamond"></span><span class="orn-line"></span></div>
+            <p class="splash-eyebrow">You Are Cordially Invited</p>
+            <h1 class="splash-names">
+                <span class="sn1">Matiyas</span>
+                <span class="samp">&amp;</span>
+                <span class="sn2">Heran</span>
+            </h1>
+            <div class="orn-row"><span class="orn-line"></span><span class="orn-dot"></span><span class="orn-line"></span></div>
+            <p class="splash-date">05 · 06 · 2026</p>
+            <button id="open-btn" class="btn-splash">Open Invitation</button>
+        </div>
+    </div>
+
+    <!-- ══════════════════════════════
+         MAIN CONTENT
+    ══════════════════════════════ -->
+    <main id="main" class="hidden">
+
+        <button class="music-btn" id="music-btn" title="Toggle music">
+            <div class="music-eq"><span></span><span></span><span></span><span></span></div>
+        </button>
+
+        <!-- ── HERO ──────────────────────────── -->
+        <header class="hero">
+            <div class="hero-img" style="background-image:url('images/photo8.jpg')"></div>
+            <div class="hero-veil"></div>
+            <div class="hero-content">
+                <p class="hero-eyebrow sr-hero sr-d1">Save the Date</p>
+                <h2 class="hero-amharic sr-hero sr-d2">ማትያስ &amp; ሄራን</h2>
+                <h1 class="hero-names sr-hero sr-d3">Matiyas <em>&amp;</em> Heran</h1>
+                <div class="hero-rule sr-hero sr-d4"></div>
+                <p class="hero-date sr-hero sr-d5">June 5 · 2026</p>
+            </div>
+            <div class="scroll-hint">
+                <div class="scroll-track"><div class="scroll-dot-anim"></div></div>
+                <span>Scroll</span>
+            </div>
+        </header>
+
+        <!-- ── INVITATION MESSAGE ─────────────── -->
+        <section class="sect-invite">
+            <div class="invite-wrap">
+                <div class="orn-row wide reveal"><span class="orn-line long"></span><span class="orn-diamond"></span><span class="orn-line long"></span></div>
+                <p class="lede reveal r-d1">Dear Family &amp; Friends</p>
+                <h2 class="invite-heading reveal r-d2">With Joyful Hearts</h2>
+                <blockquote class="invite-verse reveal r-d3">
+                    "Therefore what God has joined together,<br>let no one separate."
+                </blockquote>
+                <p class="invite-ref reveal r-d4">— Mark 10:9</p>
+                <p class="invite-body reveal r-d5">
+                    With joyful hearts and the blessing of our families, we warmly invite you
+                    to celebrate our wedding and the beginning of our new journey together
+                    in love, faith, and happiness.
+                </p>
+                <div class="invite-date reveal r-d6">June 5, 2026</div>
+            </div>
+        </section>
+
+        <!-- ── THE CELEBRATION ───────────────── -->
+        <section class="sect-celebration">
+            <div class="cel-bg" style="background-image:url('images/photo9.jpg')"></div>
+            <div class="cel-veil"></div>
+            <div class="cel-inner">
+                <p class="sect-label light reveal">The Celebration</p>
+                <h2 class="cel-heading reveal r-d1">A Day to Remember</h2>
+                <div class="timeline">
+
+                    <div class="tl-item reveal reveal-left r-d1">
+                        <div class="tl-time"><span class="tl-hr">02</span><span class="tl-ap">PM</span></div>
+                        <div class="tl-node"><div class="tl-dot-node"></div><div class="tl-vert"></div></div>
+                        <div class="tl-card">
+                            <span class="tl-icon">💍</span>
+                            <div><h3>Engagement Ceremony</h3><p>Ethiopian Skylight Hotel</p></div>
+                        </div>
+                    </div>
+
+                    <div class="tl-item reveal reveal-right r-d2">
+                        <div class="tl-time"><span class="tl-hr">03</span><span class="tl-ap">PM</span></div>
+                        <div class="tl-node"><div class="tl-dot-node"></div><div class="tl-vert"></div></div>
+                        <div class="tl-card">
+                            <span class="tl-icon">📸</span>
+                            <div><h3>Photo Session</h3><p>Garden &amp; Outdoor Lounge</p></div>
+                        </div>
+                    </div>
+
+                    <div class="tl-item reveal reveal-left r-d3">
+                        <div class="tl-time"><span class="tl-hr">05</span><span class="tl-ap">PM</span></div>
+                        <div class="tl-node"><div class="tl-dot-node"></div><div class="tl-vert"></div></div>
+                        <div class="tl-card">
+                            <span class="tl-icon">🎂</span>
+                            <div><h3>Cake Cutting</h3><p>Grand Ballroom Stage</p></div>
+                        </div>
+                    </div>
+
+                    <div class="tl-item reveal reveal-right r-d4">
+                        <div class="tl-time"><span class="tl-hr">06</span><span class="tl-ap">PM</span></div>
+                        <div class="tl-node"><div class="tl-dot-node"></div><div class="tl-vert"></div></div>
+                        <div class="tl-card">
+                            <span class="tl-icon">🍽️</span>
+                            <div><h3>Dinner &amp; Reception</h3><p>Grand Ballroom</p></div>
+                        </div>
+                    </div>
+
+                    <div class="tl-item reveal reveal-left r-d5">
+                        <div class="tl-time"><span class="tl-hr">08</span><span class="tl-ap">PM</span></div>
+                        <div class="tl-node"><div class="tl-dot-node"></div></div>
+                        <div class="tl-card">
+                            <span class="tl-icon">💃</span>
+                            <div><h3>Dancing &amp; Celebration</h3><p>Live Music &amp; DJ</p></div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ── COUNTDOWN ──────────────────────── -->
+        <section class="sect-countdown">
+            <div class="cd-bg" style="background-image:url('images/photo15.jpg')"></div>
+            <div class="cd-veil"></div>
+            <div class="cd-inner reveal reveal-scale">
+                <p class="sect-label light">Days Until Our Special Day</p>
+                <div class="cd-timer">
+                    <div class="cd-seg"><span class="cd-num" id="cd-days">00</span><p>Days</p></div>
+                    <span class="cd-colon">:</span>
+                    <div class="cd-seg"><span class="cd-num" id="cd-hours">00</span><p>Hrs</p></div>
+                    <span class="cd-colon">:</span>
+                    <div class="cd-seg"><span class="cd-num" id="cd-mins">00</span><p>Min</p></div>
+                    <span class="cd-colon">:</span>
+                    <div class="cd-seg"><span class="cd-num" id="cd-secs">00</span><p>Sec</p></div>
+                </div>
+                <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Matiyas+and+Heran+Wedding&dates=20260605T113000Z/20260605T210000Z&location=Ethiopian+Skylight+Hotel"
+                   target="_blank" class="btn-primary">Add to Calendar</a>
+            </div>
+        </section>
+
+        <!-- ── CALENDAR ───────────────────────── -->
+        <section class="sect-calendar">
+            <div class="cal-bg" style="background-image:url('images/photo7.jpg')"></div>
+            <div class="cal-veil"></div>
+            <div class="cal-inner">
+                <p class="cal-big reveal">June 5, 2026</p>
+                <div class="cal-card reveal r-d2">
+                    <p class="cal-month">June 2026</p>
+                    <div class="cal-grid">
+                        <div class="cal-dh">Sun</div><div class="cal-dh">Mon</div><div class="cal-dh">Tue</div>
+                        <div class="cal-dh">Wed</div><div class="cal-dh">Thu</div><div class="cal-dh">Fri</div><div class="cal-dh">Sat</div>
+                        <div></div><div></div><div class="cal-d">1</div>
+                        <div class="cal-d">2</div><div class="cal-d">3</div><div class="cal-d">4</div>
+                        <div class="cal-d wedding">5</div>
+                        <div class="cal-d">6</div><div class="cal-d">7</div><div class="cal-d">8</div>
+                        <div class="cal-d">9</div><div class="cal-d">10</div><div class="cal-d">11</div>
+                        <div class="cal-d">12</div><div class="cal-d">13</div><div class="cal-d">14</div>
+                        <div class="cal-d">15</div><div class="cal-d">16</div><div class="cal-d">17</div>
+                        <div class="cal-d">18</div><div class="cal-d">19</div><div class="cal-d">20</div>
+                        <div class="cal-d">21</div><div class="cal-d">22</div><div class="cal-d">23</div>
+                        <div class="cal-d">24</div><div class="cal-d">25</div><div class="cal-d">26</div>
+                        <div class="cal-d">27</div><div class="cal-d">28</div><div class="cal-d">29</div>
+                        <div class="cal-d">30</div>
+                    </div>
+<div style="
+    font-family: 'Jost', sans-serif;
+    font-size: 0.75rem;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-style: italic;
+">
+    Save the Date
+</div>                </div>
+            </div>
+        </section>
+
+        <!-- ── LOCATION ───────────────────────── -->
+        <section class="sect-location">
+            <div class="loc-inner">
+                <p class="sect-label reveal">Venue</p>
+                <h2 class="loc-title reveal r-d1">Where to Find Us</h2>
+                <p class="loc-addr reveal r-d2">Ethiopian Skylight Hotel · Airport Road · Addis Ababa</p>
+                <div class="map-box reveal r-d3">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3940.707567793543!2d38.79051877587849!3d8.998246489436402!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x164b857714f0e1d5%3A0x228c0404870c8088!2sEthiopian%20Skylight%20Hotel!5e0!3m2!1sen!2set!4v1715080000000!5m2!1sen!2set"
+                        width="100%" height="420" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+                <a href="https://maps.app.goo.gl/3QW6Daqi6DkH6hC87" target="_blank" class="btn-primary reveal r-d4">Open in Google Maps</a>
+            </div>
+        </section>
+
+        <!-- ── GALLERY ────────────────────────── -->
+        <section class="sect-gallery">
+            <div class="gal-inner">
+                <p class="sect-label reveal">Our Story</p>
+                <div class="slider-wrap reveal r-d1">
+                    <div class="slider" id="slider">
+                        <div class="slide"><img src="images/photo12.jpg" alt="Matiyas &amp; Heran"></div>
+                        <div class="slide"><img src="images/photo1.jpg"  alt="Matiyas &amp; Heran"></div>
+                        <div class="slide"><img src="images/photo2.jpg"  alt="Matiyas &amp; Heran"></div>
+                        <div class="slide"><img src="images/photo3.jpg"  alt="Matiyas &amp; Heran"></div>
+                        <div class="slide"><img src="images/photo4.jpg"  alt="Matiyas &amp; Heran"></div>
+                        <div class="slide"><img src="images/photo5.jpg"  alt="Matiyas &amp; Heran"></div>
+                        <div class="slide"><img src="images/photo6.jpg"  alt="Matiyas &amp; Heran"></div>
+                        <div class="slide"><img src="images/photo7.jpg"  alt="Matiyas &amp; Heran"></div>
+                        <div class="slide"><img src="images/photo13.jpg" alt="Matiyas &amp; Heran"></div>
+                        <div class="slide"><img src="images/photo11.jpg" alt="Matiyas &amp; Heran"></div>
+                        <div class="slide"><img src="images/photo9.jpg"  alt="Matiyas &amp; Heran"></div>
+                        <div class="slide"><img src="images/photo10.jpg" alt="Matiyas &amp; Heran"></div>
+                        <div class="slide"><img src="images/photo14.jpg" alt="Matiyas &amp; Heran"></div>
+                    </div>
+                    <button class="sl-arr sl-prev" id="sl-prev">&#10094;</button>
+                    <button class="sl-arr sl-next" id="sl-next">&#10095;</button>
+                </div>
+                <div class="slider-dots" id="slider-dots"></div>
+            </div>
+        </section>
+
+        <!-- ── RSVP ───────────────────────────── -->
+        <section class="sect-rsvp">
+            <div class="rsvp-inner">
+                <p class="sect-label reveal">RSVP</p>
+                <h2 class="rsvp-title reveal r-d1">Join Our Joy</h2>
+                <p class="rsvp-sub reveal r-d2">We'd love to celebrate with you</p>
+
+                <div class="rsvp-card reveal r-d3">
+
+                    <div class="field-grp">
+                        <label class="f-label" for="guest-name">Full Name</label>
+                        <input class="f-input" type="text" id="guest-name" placeholder="Enter your full name">
+                    </div>
+
+                    <div class="field-grp">
+                        <label class="f-label">Will You Attend?</label>
+                        <div class="tog-row" id="attend-group">
+                            <button type="button" class="tog active" data-val="yes">Yes, I'll be there ✓</button>
+                            <button type="button" class="tog" data-val="no">Sorry, I can't make it</button>
+                        </div>
+                        <input type="hidden" id="attendance" value="yes">
+                    </div>
+
+                    <div class="field-grp">
+                        <label class="f-label">Your Connection</label>
+                        <div class="tog-row" id="relation-group">
+                            <button type="button" class="tog" data-val="heran">Heran's Side</button>
+                            <button type="button" class="tog" data-val="matiyas">Matiyas's Side</button>
+                            <button type="button" class="tog active" data-val="both">Both</button>
+                        </div>
+                        <input type="hidden" id="relationship" value="both">
+                    </div>
+
+                    <div class="field-grp">
+                        <label class="f-label" for="message">Message for the Couple</label>
+                        <textarea class="f-input f-textarea" id="message" placeholder="Share your warm wishes…"></textarea>
+                    </div>
+
+                    <button class="btn-submit" id="rsvp-submit">
+                        <span>Send RSVP</span>
+                        <svg width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M2 7.5H13M13 7.5L9 3.5M13 7.5L9 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                </div>
+
+                <div id="rsvp-response"></div>
+                <div id="qr-wrap"></div>
+
+            </div>
+        </section>
+
+        <!-- ── FOOTER ─────────────────────────── -->
+        <footer class="footer">
+            <div class="orn-row wide"><span class="orn-line long"></span><span class="orn-diamond gold"></span><span class="orn-line long"></span></div>
+            <h2 class="footer-names">Matiyas &amp; Heran</h2>
+            <p class="footer-verse">"What God has joined together"</p>
+            <a href="https://t.me/Heraak" target="_blank" class="footer-tg">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                    <path d="M22.5 2.5L2.5 10.5L9.5 13.5L12.5 21.5L22.5 2.5Z" fill="#229ED9"/>
+                    <path d="M9.5 13.5L15.5 15.5L12.5 21.5L9.5 13.5Z" fill="#40B3E6"/>
+                </svg>
+                Share via Telegram
+            </a>
+            <p class="footer-credit">Developed by Abenet ·2026</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
